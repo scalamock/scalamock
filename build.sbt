@@ -84,7 +84,7 @@ lazy val `scalamock-cats-effect` = crossProject(JSPlatform, JVMPlatform, NativeP
     crossScalaSettings,
     libraryDependencies ++= Seq(
 
-      "org.typelevel" %% "cats-effect" % "3.7.1",
+      "org.typelevel" %% "cats-effect" % "3.7.2",
       "org.typelevel" %% "munit-cats-effect" % "2.2.1" % Test
     )
   )
