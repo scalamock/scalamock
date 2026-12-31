@@ -59,7 +59,7 @@ lazy val `scalamock-zio` = crossProject(JSPlatform, JVMPlatform, NativePlatform)
     commonSettings,
     crossScalaSettings,
     libraryDependencies ++= {
-      val zioVersion = "2.1.28"
+      val zioVersion = "2.2.0"
       Seq(
         "dev.zio" %%% "zio" % zioVersion,
         "dev.zio" %%% "zio-test" % zioVersion,
